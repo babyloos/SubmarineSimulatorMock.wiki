@@ -12,6 +12,8 @@ https://shibuya24.info/entry/unity-smartphone-project
 2. Xcodeプロジェクトの書き出し
    - ビルド設定ダイアログのbuildをクリック
    - ※実機でなくシミュレータで動作確認を行う場合はtargetSDKをsimuratorに変更しないといけないかもしれない
+   - ※UnityEditorが最新の状態でビルドしないとxcodeでのビルドに失敗することがある
+https://qiita.com/_katsuma/items/0ce6a908da046080d892
 3. MacでXcodeで書き出したXcodeプロジェクトを開く
 4. アカウントの設定を行う
 ![image](https://github.com/user-attachments/assets/e3f49ccd-9a12-4e32-ad97-51ef95b971c7)
