@@ -1,1 +1,4 @@
-Welcome to the SubmarineSimulatorMock wiki!
+## ビルド方法
+### iOS向けビルド
+
+### Android向けビルド
