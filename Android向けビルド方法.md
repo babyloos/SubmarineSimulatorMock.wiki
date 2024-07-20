@@ -3,7 +3,8 @@
 
 ## 参考URL
 
-
 ## ビルド手順
-- 参考URL
+1. File -> BuildSettingsからPlatformをAndroidに切り替える
+2. Buildを押下しBuild
+3. 出力されたapkを本体へ転送する
 
