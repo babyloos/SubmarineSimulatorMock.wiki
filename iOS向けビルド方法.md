@@ -23,3 +23,5 @@ https://qiita.com/_katsuma/items/0ce6a908da046080d892
 - xcodeでビルドを行うためにはストレージのある程度の空き容量が必要
 - 以下を参考に空き容量を増やす
 - https://qiita.com/eytyet/items/133dc9be14135b92c572
+- Unityプロジェクトを外部ストレージに置いているとdllが含まれているとかでiOS向けビルドが行えない
+   - 出力先は外部ストレージで問題ない
