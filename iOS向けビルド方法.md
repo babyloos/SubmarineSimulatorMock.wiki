@@ -24,4 +24,4 @@ https://qiita.com/_katsuma/items/0ce6a908da046080d892
 - 以下を参考に空き容量を増やす
 - https://qiita.com/eytyet/items/133dc9be14135b92c572
 - Unityプロジェクトを外部ストレージに置いているとdllが含まれているとかでiOS向けビルドが行えない
-   - 出力先は外部ストレージで問題ない
+   - xcodeプロジェクトの出力先も内部ストレージに出力する必要がある
